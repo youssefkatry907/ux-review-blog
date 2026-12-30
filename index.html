@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The UX Review Blog</title>
+    <meta name="description" content="A blog about UX design and research.">
+    <link rel="icon" href="./assets/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <!-- ========== Header ========== -->
+    <div id="header">
+        <div class="container header-container">
+            <div class="header-bar border-thin">
+                <a id="logo" href="#hero">
+                    <span>The UX</span>
+                    <span class="logo-accent">Review</span>
+                </a>
+
+                <nav id="main-nav">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#hero">HOME</a>
+                            <i class="fa-solid fa-star nav-star"></i>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#latestArticles">LATEST ARTICLES</a>
+                            <i class="fa-solid fa-star nav-star"></i>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#authors">AUTHORS</a>
+                            <i class="fa-solid fa-star nav-star"></i>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#community">COMMUNITY</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <a id="header-subscribe" class="border-thin" href="#community">SUBSCRIBE NOW</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== Hero ========== -->
+    <div id="hero" class="border-thin">
+        <div class="shape hero-shape-black"></div>
+        <div class="shape hero-shape-red"></div>
+        <div class="shape hero-shape-blue"></div>
+
+        <div class="container hero-container">
+            <div class="hero-text">
+                <div class="hero-tag border-thin shadow-xs">🔥 TRENDING NOW</div>
+                <h1 class="hero-title">
+                    BRUTAL<br>
+                    <span class="text-red">THOUGHTS</span><br>
+                    <span class="text-blue">BOLD IDEAS</span>
+                </h1>
+                <p class="hero-description border-thin shadow-xs">
+                    Raw, unfiltered content about tech, design, and culture. No
+                    sugar-coating, just pure truth that hits different.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-black border-thick" type="button">
+                        <i class="fa-solid fa-rocket"></i>
+                        <span>START READING</span>
+                    </button>
+                    <button class="btn btn-white border-thick" type="button">
+                        <i class="fa-solid fa-play"></i>
+                        <span>WATCH INTRO</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-media">
+                <div class="hero-image-box border-thick shadow-md lift">
+                    <img class="hero-image" src="./assets/hero.png" alt="Abstract brutalist geometric shapes in bold colors">
+                </div>
+                <div class="badge badge-red hero-badge border-thin shadow-xs">FEATURED</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== Latest Articles ========== -->
+    <div id="latestArticles" class="border-thin">
+        <div class="container articles-container">
+            <div class="articles-main">
+                <div class="articles-top">
+                    <h2 class="section-title">LATEST ARTICLES</h2>
+                    <div class="fresh-tag border-thin shadow-xs">🔥 FRESH CONTENT</div>
+                </div>
+
+                <div class="articles-list">
+                    <div class="article-card article-red border-thick shadow-sm lift">
+                        <div class="article-media">
+                            <img class="article-image border-thin" src="./assets/user-engagement.jpg" alt="Bold website design with sharp edges">
+                            <div class="badge badge-small badge-red badge-right border-thin">NEW</div>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-tag tag-yellow border-thin shadow-xs">TECH</div>
+                            <h3 class="article-title">Why Your Website Needs More Edge</h3>
+                            <p class="article-text">
+                                Exploring the psychological impact of bold, unapologetic
+                                design choices on user engagement and brand perception in
+                                the digital age.
+                            </p>
+                            <div class="article-info">
+                                <span class="info-item"><i class="fa-solid fa-user"></i>BY ALEX BRUTAL</span>
+                                <span class="info-item"><i class="fa-solid fa-calendar"></i>JAN 8, 2025</span>
+                                <span class="info-item"><i class="fa-solid fa-clock"></i>5 MIN READ</span>
+                                <span class="info-item text-red"><i class="fa-solid fa-heart"></i>127</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="article-card article-blue border-thick shadow-sm lift">
+                        <div class="article-media">
+                            <img class="article-image border-thin" src="./assets/guide-to-typography.avif" alt="Bold experimental typography">
+                            <div class="badge badge-small badge-blue badge-left border-thin">HOT</div>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-tag tag-green border-thin shadow-xs">DESIGN</div>
+                            <h3 class="article-title">Typography That Screams</h3>
+                            <p class="article-text">
+                                How to choose and implement bold typography that commands
+                                attention without sacrificing readability or user
+                                experience.
+                            </p>
+                            <div class="article-info">
+                                <span class="info-item"><i class="fa-solid fa-user"></i>BY ARNOLD REEVE</span>
+                                <span class="info-item"><i class="fa-solid fa-calendar"></i>JAN 6, 2025</span>
+                                <span class="info-item"><i class="fa-solid fa-clock"></i>7 MIN READ</span>
+                                <span class="info-item text-red"><i class="fa-solid fa-heart"></i>89</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="article-card article-purple border-thick shadow-sm lift">
+                        <div class="article-media">
+                            <img class="article-image border-thin" src="./assets/anti-instagram.jpg" alt="Raw, authentic social media content">
+                            <div class="badge badge-small badge-purple badge-tilt border-thin">VIRAL</div>
+                        </div>
+                        <div class="article-content">
+                            <div class="article-tag tag-pink border-thin shadow-xs">CULTURE</div>
+                            <h3 class="article-title">The Anti-Instagram Movement</h3>
+                            <p class="article-text">
+                                Young creators are abandoning polished feeds for raw,
+                                authentic content that celebrates imperfection and real
+                                human connection.
+                            </p>
+                            <div class="article-info">
+                                <span class="info-item"><i class="fa-solid fa-user"></i>BY MIKE EDGE</span>
+                                <span class="info-item"><i class="fa-solid fa-calendar"></i>JAN 4, 2025</span>
+                                <span class="info-item"><i class="fa-solid fa-clock"></i>4 MIN READ</span>
+                                <span class="info-item text-red"><i class="fa-solid fa-heart"></i>203</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="btn btn-black load-more" type="button">
+                    <i class="fa-solid fa-plus"></i>
+                    <span>LOAD MORE ARTICLES</span>
+                </button>
+            </div>
+
+            <div class="articles-side">
+                <div class="side-sticky">
+                    <div class="side-box border-thick shadow-md">
+                        <h3 class="side-title">TRENDING NOW</h3>
+                        <div class="trend-list">
+                            <div class="trend-item trend-red">
+                                <span class="trend-number">01</span>
+                                <div>
+                                    <h4 class="trend-title">The Death of Minimalism</h4>
+                                    <p class="trend-reads">12.5K reads • 🔥 Trending</p>
+                                </div>
+                            </div>
+                            <div class="trend-item trend-blue">
+                                <span class="trend-number">02</span>
+                                <div>
+                                    <h4 class="trend-title">Chaos as a Design System</h4>
+                                    <p class="trend-reads">8.2K reads • ⚡ Rising</p>
+                                </div>
+                            </div>
+                            <div class="trend-item trend-purple">
+                                <span class="trend-number">03</span>
+                                <div>
+                                    <h4 class="trend-title">Digital Rebellion</h4>
+                                    <p class="trend-reads">6.7K reads • 💥 Hot</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="side-box border-thick shadow-md">
+                        <h3 class="side-title">CATEGORIES</h3>
+                        <div class="category-list">
+                            <button class="category category-yellow border-thin" type="button">TECH (24)</button>
+                            <button class="category category-green border-thin" type="button">DESIGN (18)</button>
+                            <button class="category category-pink border-thin" type="button">CULTURE (15)</button>
+                            <button class="category category-blue border-thin" type="button">OPINION (12)</button>
+                            <button class="category category-purple border-thin" type="button">TUTORIALS (9)</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
